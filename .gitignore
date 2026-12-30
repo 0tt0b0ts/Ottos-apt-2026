@@ -1,0 +1,6 @@
+# Videos stay out of the repo
+*.mp4
+*.mov
+*.m4v
+*.webm
+.DS_Store
